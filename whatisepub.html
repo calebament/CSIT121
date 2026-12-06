@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>What is an ePub?</title>
+    <link rel="stylesheet" href="lab10style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+<header>
+        <h1>What is an ePub?</h1>
+</header>
+
+    <div class="topnav" id="myTopnav">
+        <a href="whatisepub.html" class="active">What is an ePub?</a>
+        <a href="importanceofepub.html">ePub importance</a>
+        <a href="usesofepub.html">ePub uses</a>
+        <a href="sources.html">Sources</a>
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+        </a>
+    </div>
+
+    <main>
+        <h2>What is an ePub?</h2>
+        <p>
+            The web standard ePub is short for electronic publication. It is a digital format typically used for eBooks that allows more flexibility across different devices. The current and standard version of ePub is 3.3, and updates are frequently made to improve accessibility across more devices. ePub 3.4 is currently in development with improved support and experience.
+        </p>
+
+        <p>
+            Structurally, ePub is a zip file that contains content files, as well as other files that can style, organize, and present the content. These files use other types of web standards, such as HTML and CSS as well as image files. ePub can be used for interactive content and can include audio and video files. It can use all of these features to create a more accessible and immersive experience than other ebook files like PDFs.
+        </p>
+
+        <p>
+           ePub files also contain instructions on how to display the content within its metadata. The resources in the file is separated into the manifest plane, the spine plane, and the content plane. The manifest plane covers the resources involving publication while the spine plane renders the spine and the content plane renders content documents. With my own experience using ePub files, they can be opened in just about any reading application on both my phone and my laptop. 
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Caleb Ament. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+
+</body>
+
+</html>
